@@ -1,0 +1,60 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "rollNo": "101",
+      "class": "BCA",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Ananya Verma",
+      "rollNo": "102",
+      "class": "BCA",
+      "email": "ananya@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Amit Singh",
+      "rollNo": "103",
+      "class": "BCA",
+      "email": "amit@gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "Priya Patel",
+      "rollNo": "104",
+      "class": "BCA",
+      "email": "priya@gmail.com"
+    },
+    {
+      "id": 5,
+      "name": "Rohan Mehta",
+      "rollNo": "105",
+      "class": "BCA",
+      "email": "rohan@gmail.com"
+    },
+    {
+      "id": 6,
+      "name": "Sneha Kulkarni",
+      "rollNo": "106",
+      "class": "BCA",
+      "email": "sneha@gmail.com"
+    },
+    {
+      "id": 7,
+      "name": "Kunal Joshi",
+      "rollNo": "107",
+      "class": "BCA",
+      "email": "kunal@gmail.com"
+    },
+    {
+      "id": 8,
+      "name": "Neha Desai",
+      "rollNo": "108",
+      "class": "BCA",
+      "email": "neha@gmail.com"
+    }
+  ]
+}

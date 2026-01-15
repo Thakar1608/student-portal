@@ -1,0 +1,36 @@
+/* ===== LOGIN PAGE WRAPPER ===== */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pageEnter 0.8s ease forwards;
+}
+
+/* Entry animation */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Exit animation (on button click) */
+.login-page.exit {
+  animation: pageExit 0.6s ease forwards;
+}
+
+@keyframes pageExit {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}

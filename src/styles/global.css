@@ -1,0 +1,115 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== BACKGROUND WITH BOOK / STUDY IMAGES ===== */
+body {
+  min-height: 100vh;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  animation: bgSlide 60s infinite ease-in-out;
+}
+
+/* Dark overlay so dashboard is always visible */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: -1;
+}
+
+/* ===== IMAGE SLIDESHOW (BOOKS / STUDY THEME) ===== */
+@keyframes bgSlide {
+  /* 1st image – library books */
+  0% {
+    background-image: url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+  }
+
+  /* 2nd image – study desk with books */
+  25% {
+    background-image: url("https://images.unsplash.com/photo-1491841550275-ad7854e35ca6");
+  }
+
+  /* 3rd image – students studying with books */
+  50% {
+    background-image: url("https://images.unsplash.com/photo-1513258496099-48168024aec0");
+  }
+
+  /* 4th image – college library */
+  75% {
+    background-image: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+  }
+
+  /* loop back */
+  100% {
+    background-image: url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+  }
+}
+/* ===== LOGIN CARD (IMPROVED VISIBILITY) ===== */
+.login-card {
+  width: 360px;
+  padding: 32px;
+  border-radius: 16px;
+
+  /* Stronger glass effect */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+
+  /* Better separation from background */
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+
+  text-align: center;
+}
+
+/* Heading */
+.login-card h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Sub text */
+.login-card p {
+  font-size: 14px;
+  margin-bottom: 26px;
+  color: #e0e0e0;
+}
+
+/* ===== GOOGLE BUTTON (MORE PROMINENT) ===== */
+.google-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+
+  background: #ffffff;
+  color: #222;
+  font-size: 15px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.google-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+.google-btn:active {
+  transform: scale(0.97);
+}
