@@ -56,5 +56,25 @@
       "class": "BCA",
       "email": "neha@gmail.com"
     }
+  ],
+  "notices": [
+    {
+      "id": "1",
+      "title": "Semester Exams Schedule",
+      "date": "April 10, 2026",
+      "content": "The final semester exams are scheduled to begin next month. Please check the portal for detailed timetable and guidelines."
+    },
+    {
+      "id": "2",
+      "title": "Annual Tech Fest",
+      "date": "April 25, 2026",
+      "content": "Register now for the Annual Tech Fest. Participate in coding competitions, seminars, and hackathons! Exciting prizes to be won."
+    },
+    {
+      "id": "3",
+      "title": "Library Book Return",
+      "date": "March 30, 2026",
+      "content": "A gentle reminder to return all library books before the end of the month to avoid late fines. The library will be closed for maintenance on April 1st."
+    }
   ]
 }
